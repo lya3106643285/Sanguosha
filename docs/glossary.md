@@ -14,12 +14,26 @@
 
 候选词来自项目研究计划。后续可从 [SRC-001 网页快照](../source/index.md#src-001) 的用语、流程与规则章节查找依据；来源登记不代表相关定义已经确认。
 
+## TASK-002 的工作用语
+
+下列项目定义用于 [V0.4 草案](三国杀规则引擎-V0.4-事件语义与完整推演.md)，状态均为候选。适用范围限于 [SRC-001/002](../source/index.md) 的 3.0 快照。2026-12-29 由 Codex 对照下列章节手工复核，未作官方或平台核验。
+
+**TERM-0001　目标人次**　同一张牌的一次使用中，某角色作为目标的一次独立参与。角色相同仍可有多个人次，各有参加流程的起点。见[使用流程，多目标及注意 1–2](../source/original_rules/md/flow/use.md)与 [CASE-0011](../cases/0011-targets.md)。
+
+**TERM-0002　时机实例**　一次具体结算在指定人次或共同范围上实际到达的一次规则时机。插入返回可以延续同一实例，按规则重新开始的同名时机另计。见[插入结算顺序](../source/original_rules/md/rule/principle.md)、[处于濒死状态时](../source/original_rules/md/flow/neardeath.md)和 [CASE-0012](../cases/0012-windows.md)。
+
+**TERM-0003　发动机会**　某角色在一个**时机实例**内，对某一来源的技能按规定单位决定是否发动的一次权利或义务。与整阶段、整次濒死的生效限制分开。见[单角色结算顺序](../source/original_rules/md/rule/principle.md)及 [CASE-0012](../cases/0012-windows.md)。
+
+**TERM-0004　直接完毕**　条款明确让某次结算越过尚未经过的内部步骤并到达完毕边界，随后仍要检查条款保留的结束后事项。见[旧将朱然·胆守](../source/original_rules/md/card/hero/wu.md)及 [CASE-0014](../cases/0014-exits.md)。
+
+**TERM-0005　受到伤害**　某次伤害未被全部防止而落到承受者的事实。**失去体力**有另一条无来源的流程。二者都可能引发**扣减体力**，单凭数值下降不能判断是否受到伤害。见[伤害](../source/original_rules/md/flow/damage.md)、[失去体力](../source/original_rules/md/flow/loselife.md)和 [CASE-0005](../cases/0005-life.md)。
+
 ## 定义记录格式
 
 每个确认进入术语表的概念使用稳定 ID；定义控制在一至两句话，并把适用范围、原文定位与解释状态分开记录。
 
 ```text
-概念 ID：TERM-0001（模板示例，尚未分配）
+概念 ID：TERM-编号（模板示例）
 规范名称：
 定义：待核实
 易混淆词／不建议混用的词：

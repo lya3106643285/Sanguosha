@@ -4,6 +4,84 @@
 
 当一个决策难以回退、需要背景才能理解，并且确实比较过不同方案时，建立独立记录。日常目录调整和资料格式转换无需单独写决策记录。
 
+## TASK-002 的提议
+
+| 编号 | 需要决定的事 | 状态 |
+| --- | --- | --- |
+| [DEC-0001](0001-event-boundary.md) | 一切皆事件的边界、纯查询和原子发布 | 提议 |
+| [DEC-0002](0002-resumption.md) | 改图后的对应、进度和返回 | 提议 |
+| [DEC-0003](0003-exits.md) | 跨层退出、共同完毕和保留后续 | 提议 |
+
+## TASK-003 的修订提议
+
+这里的提议已用于 [V0.4 反例复核](../architecture/review/README.md)。各自的适用范围和复议条件见正文。初稿及后续试算都不等于底本裁定。
+
+| 编号 | 需要决定的事 | 状态 |
+| --- | --- | --- |
+| [DEC-0004](0004-dependent-positions.md) | 一次置入对应的后段及其收尾检查 | 提议 |
+| [DEC-0005](0005-return-conditions.md) | 事实成立、未尽工作与交还控制 | 提议 |
+| [DEC-0006](0006-questions-at-boundaries.md) | 条件的读取位置与同一阶段内的分段执行 | 提议 |
+| [DEC-0007](0007-card-history.md) | 分清牌的位置、当次用途与期间履历 | 提议 |
+| [DEC-0008](0008-choice-and-observation.md) | 当前决定、可见范围与后续执行分开判定 | 提议 |
+| [DEC-0009](0009-interrupted-work.md) | 反向检查失去原返回处的中间工作 | 提议 |
+| [DEC-0010](0010-presence-and-source.md) | 移除后的一次资格与换人时的承接 | 提议 |
+| [DEC-0011](0011-rescue-basis.md) | 按事件确定濒死入口、救援与存活条件 | 提议 |
+| [DEC-0012](0012-card-scope.md) | 把响应和后续定位到实际影响的使用和目标 | 提议 |
+| [DEC-0013](0013-selection-and-delivery.md) | 区分观看、取用依据和日后取回的范围 | 提议 |
+| [DEC-0014](0014-use-accounting.md) | 把额度修正落实到被指的那一次使用 | 提议 |
+| [DEC-0015](0015-equipment-lifetime.md) | 划定装备在槽、提供能力、使用受限的各自区间 | 提议 |
+| [DEC-0016](0016-target-domain.md) | 分清每次问到的候选、材料和范围 | 提议 |
+| [DEC-0017](0017-damage-origin.md) | 保留伤害的直接依据、渠道和结算人次 | 提议 |
+| [DEC-0018](0018-return-from-rescue.md) | 从嵌套濒死返回时核对等待位置和原人状态 | 提议 |
+| [DEC-0019](0019-redirect-and-repeat.md) | 按实际后继核对改向材料和重复所读的历史 | 提议 |
+| [DEC-0020](0020-choice-result.md) | 唯一选择、无项检查与以此法的后续取数 | 提议 |
+| [DEC-0021](0021-death-eligibility.md) | 以死亡时体力和有效限制检查本人技能，分开标签与强制 | 提议 |
+| [DEC-0022](0022-turn-boundaries.md) | 回合位置、有效期间、结束检查和历史归属 | 提议 |
+| [DEC-0023](0023-rule-scope.md) | 具体条款建立权限，流程名单和排他规则分别核验 | 提议 |
+| [DEC-0024](0024-response-return.md) | 停止征询和交还响应分别处理，材料随该次请求交接 | 提议 |
+| [DEC-0025](0025-disabled-until.md) | 限制可来自仍未结束的外层濒死 | 提议 |
+| [DEC-0026](0026-finite-use.md) | 一次使用也不预设有限长度 | 提议 |
+| [DEC-0027](0027-pending-depth.md) | 不以牌数为尚未返回的结算层数定上限 | 提议 |
+| [DEC-0028](0028-reveal-moments.md) | 分开明置许可、行动资格与返回后才检查的效果 | 提议 |
+| [DEC-0029](0029-counting-evidence.md) | 分清多条证据给一次资格、有限观察下合算与既有待办转交 | 提议 |
+| [DEC-0030](0030-no-finite-exit.md) | 分开可无限延伸与所有继续方式都没有有限出口 | 提议 |
+| [DEC-0031](0031-decision-history.md) | 将可见历史、逐条合法与当事人能够保证的选择分开 | 提议 |
+| [DEC-0032](0032-entry-evidence.md) | 中段推演区分既往事实、初值和未给的发放或登场 | 提议 |
+| [DEC-0033](0033-local-direction.md) | 结算方向只改本次遍历，插入另查起点与方向 | 提议 |
+| [DEC-0034](0034-joint-choice.md) | 分别作答的决定可同属一次事件，选择和移动各有边界 | 提议 |
+| [DEC-0035](0035-change-and-guard.md) | 事件发生、所问数值改变与轮到时有权发动分别判断 | 提议 |
+| [DEC-0036](0036-observation-and-choice.md) | 同一操作明确授予的观察可供本次决定，指定另查 | 提议 |
+| [DEC-0037](0037-proof-of-action.md) | 核对原实体、当前操作权和本次要求的实际动作 | 提议 |
+| [DEC-0038](0038-effect-object.md) | 发动目标、支付材料和后段对象各有检查时点 | 提议 |
+| [DEC-0039](0039-count-and-precedence.md) | 同目标重复时次数与两人交错的先后 | 提议 |
+| [DEC-0040](0040-before-first-move.md) | 在首次移区前打断已选支付所需的证据 | 提议 |
+| [DEC-0041](0041-waiting-turn.md) | 额外回合持续插入时，待行者能否轮到 | 提议 |
+| [DEC-0042](0042-last-boundary.md) | 回看历史先定哪一次，再查哪一刻 | 提议 |
+| [DEC-0043](0043-turn-after-death.md) | 何时停止记本回合，何时才执行回合结束后 | 提议 |
+| [DEC-0044](0044-paid-top-cards.md) | 珠联以前已经离堆，还是珠联以后才要拿牌 | 提议 |
+| [DEC-0045](0045-actions-on-cargo.md) | 分开材料的操作许可、本次身份与移动后失牌 | 提议 |
+| [DEC-0046](0046-linked-movements.md) | 一批相关移动分别记录事由、共同到达与后续时机 | 提议 |
+| [DEC-0047](0047-simultaneous-uses.md) | 同一枚实体可参与两次未完使用，等待与响应目标分列 | 提议 |
+| [DEC-0048](0048-cleanup-responsibility.md) | 中断后按当前用途认定剩余材料，分别检验清理先后 | 提议 |
+| [DEC-0049](0049-operation-role.md) | 先认清“并”连接了哪些操作，再推它们的时刻 | 提议 |
+| [DEC-0050](0050-death-discards.md) | 查询因死亡弃置的牌时保留具体指令 | 提议 |
+| [DEC-0051](0051-work-done.md) | 每个按次执行的要求要认得自己已经完成的那几次 | 提议 |
+| [DEC-0052](0052-previous-use.md) | 按哪一次使用之前的哪些事实取前一张 | 提议 |
+| [DEC-0053](0053-a-choice-for-each-target.md) | 为每一个目标保留当时替他选的事 | 提议 |
+| [DEC-0054](0054-attribution-through-a-use.md) | 接手者继续使用一张牌，已发生的事和未到的资格分开核 | 提议 |
+| [DEC-0055](0055-empty-choices.md) | 被要求的人、可选的内容和已经发动的次数能否相互推断 | 提议 |
+| [DEC-0056](0056-observations-across-histories.md) | 合并路径怎样保留多名参与者各凭所见能做到的事 | 提议 |
+| [DEC-0057](0057-end-the-action-phase.md) | 已进入的阶段可以停止接收行动，仍有两项出口待查 | 提议 |
+| [DEC-0058](0058-general-and-replacement.md) | 分别核对武将牌、位置、仍有的技能和下一项移除 | 提议 |
+| [DEC-0059](0059-values-on-repeat.md) | 分别检验重复动作、持有份数和数值上界 | 提议 |
+| [DEC-0060](0060-two-cost-observers.md) | 同时消耗中的两次移动、读取与待办 | 提议 |
+| [DEC-0061](0061-rescued-and-hit-again.md) | 获救后再次扣至零，旧的酒还在等 | 提议 |
+| [DEC-0062](0062-which-rescue-still-answers.md) | 不再进入濒死时，要指出还有哪次求救能处理后果 | 提议 |
+| [DEC-0063](0063-conversion-and-target-count.md) | 转成火杀与多选一人各有依据 | 提议 |
+| [DEC-0064](0064-each-waiting-event.md) | 撤去一条等待关系后，分别检查谁能先继续 | 提议 |
+
+一切皆事件是本轮用户给定的原则。提议状态针对具体抽象和解释。其余细化见[V0.4 变更记录](../architecture/changes.md)。
+
 ## 命名与状态
 
 文件使用 `0001-short-title.md` 格式，ID 使用 `DEC-0001`，从第一份真实记录开始分配。状态可为“提议”“已接受”“已否决”“已废止”“被替代”。
